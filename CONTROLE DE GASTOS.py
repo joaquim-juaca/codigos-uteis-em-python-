@@ -14,16 +14,16 @@ def controle_de_gastos():
         montante=capital-boletos-casos_especias
         print(f"seu capital resatante se baseia em:{montante}")
         print()
-        print("pronto,agora dividiremos o seu dinhero em alimentação,lazer,investimento e reserva de emergencia:")
+        print("pronto,agora dividiremos o seu dinhero em alimentção,lazer,investimento e reserva de emergencia:")
         print()
         lazer=(montante/100)*30
         investimento=(montante/100)*40
         reser_emergencia=(montante/100)*30
-        print(f"2-seus gastos com lazer seram no maximo R${lazer}")
+        print(f"1-seus gastos com lazer seram no maximo R${lazer}")
         print()
-        print(f"3-seus gastos com investimento seram no maximo R${investimento}")
+        print(f"2-seus gastos com investimento seram no maximo R${investimento}")
         print()
-        print(f"4-sua reserva de emergencia será de R${reser_emergencia}")
+        print(f"3-sua reserva de emergencia será de R${reser_emergencia}")
         print()
     else:
         print("VOCÊ ESTÁ FALIDO!!!")
